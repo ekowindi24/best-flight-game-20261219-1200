@@ -1,0 +1,5 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#071426;font-family:Verdana,Geneva,sans-serif;color:#eaf6ff}
+#wrap{min-height:100%;display:grid;place-items:center;background:radial-gradient(circle at 50% 20%,#173a5e,#050d1a 70%);padding:10px}
+canvas{width:min(1280px,100%);height:auto;aspect-ratio:16/9;display:block;border:2px solid #2b5a83;border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.55);background:#79b7dd;cursor:crosshair}
+#hint{margin-top:8px;font-size:13px;letter-spacing:.04em;color:#a9cbe4;text-align:center}
